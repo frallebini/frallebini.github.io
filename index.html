@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Francesco Ballerini</title>
+  <meta name="description" content="Francesco Ballerini, PhD candidate at the University of Bologna, working on weight space learning and neural fields.">
+  <meta property="og:title" content="Francesco Ballerini">
+  <meta property="og:description" content="PhD candidate at the University of Bologna. Weight space learning and neural fields.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://frallebini.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+
+  <header class="intro">
+    <!-- PHOTO: put a square photo.jpg next to this file, then remove the comment marks around the next line.
+    <img class="photo" src="photo.jpg" alt="Francesco Ballerini" width="160" height="160">
+    -->
+    <h1>Francesco Ballerini</h1>
+    <p class="role">PhD candidate in Computer Science and Engineering<br>
+      <a href="https://cvlab.unibo.it/">CVLab</a>, University of Bologna</p>
+    <ul class="links">
+      <li><a href="mailto:francesco.ballerini4@unibo.it">Email</a></li>
+      <li><a href="https://scholar.google.com/citations?user=d_EdMVQAAAAJ">Google Scholar</a></li>
+      <li><a href="https://github.com/frallebini">GitHub</a></li>
+    </ul>
+    <!-- Divider: pixels turn into cubes, then into a neural network. Narrower screens get a shorter strip of the same height. -->
+    <picture>
+      <source media="(max-width: 460px)" srcset="metamorphosis-small.svg" width="350" height="48">
+      <source media="(max-width: 640px)" srcset="metamorphosis-medium.svg" width="500" height="48">
+      <img class="strip" src="metamorphosis.svg" alt="" width="716" height="48">
+    </picture>
+  </header>
+
+  <main>
+    <section aria-labelledby="about">
+      <h2 id="about">About</h2>
+      <p>I am a PhD candidate at the University of Bologna, working under the supervision of
+        <a href="https://scholar.google.com/citations?user=1kcIJG0AAAAJ">Samuele Salti</a>.
+        My research area is weight space learning, which treats the weights of trained neural
+        networks as data that other neural networks can process. In particular, I focus on neural
+        fields: networks that each encode a signal, such as the shape or appearance of a 3D object.
+        My goal is to process their weights without reconstructing that signal, and I am especially
+        interested in the interplay between their initialization and permutation symmetries.</p>
+    </section>
+
+    <section aria-labelledby="news">
+      <h2 id="news">News</h2>
+      <!-- NEWS: events attended or coming up, newest first. Copy one <li> block to add an item. -->
+      <ul class="rows">
+        <li><span class="when">2026</span>
+          <p>I presented the paper <a href="https://cvlab.unibo.it/gmnerf/">Weight Space Representation Learning on Diverse NeRF Architectures</a> at the International Conference on Learning Representations (ICLR) in Rio de Janeiro, Brazil, April 23–27.</p></li>
+        <li><span class="when">2025–<wbr>2026</span>
+          <p>I was a visiting researcher at the National and Kapodistrian University of Athens, working with <a href="https://scholar.google.com/citations?user=z1bkjU8AAAAJ">Yannis Panagakis</a> and <a href="https://gbouritsas.github.io/">Giorgos Bouritsas</a>, from October 2025 to March 2026.</p></li>
+        <li><span class="when">2025</span>
+          <p>I attended the <a href="https://sites.google.com/view/tc2-dlg-2">2nd IAPR Summer School on Deep Learning on Graphs</a> in Bertinoro, Italy, July 7–9.</p></li>
+        <li><span class="when">2024</span>
+          <p>I attended the <a href="https://icvss.dmi.unict.it/icvss2024/">International Computer Vision Summer School</a> (ICVSS) in Ragusa, Italy, July 7–13.</p></li>
+        <li><span class="when">2024</span>
+          <p>I presented the paper <a href="https://cvlab.unibo.it/clip2nerf/">Connecting NeRFs, Images, and Text</a> at the <a href="https://inrv.github.io/">Implicit Neural Representation for Vision</a> workshop of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) in Seattle, USA, June 17–21.</p></li>
+        <li><span class="when">2024</span>
+          <p>I presented the paper <a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/d1f9e4a9f109b6e8b75ed362736f22ec-Abstract-Conference.html">Neural Processing of Tri-Plane Hybrid Neural Fields</a> at the International Conference on Learning Representations (ICLR) in Vienna, Austria, May 7–11.</p></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="publications">
+      <h2 id="publications">Publications</h2>
+      <!-- PUBLICATIONS: newest first. Copy one <li> block to add a paper. -->
+      <ul class="rows">
+
+        <li><span class="when">2026</span>
+          <article>
+            <h3>Weight Space Representation Learning on Diverse NeRF Architectures</h3>
+            <p class="authors"><b>Francesco Ballerini</b>, Pierluigi Zama Ramirez, Luigi Di Stefano, Samuele Salti</p>
+            <p class="venue">International Conference on Learning Representations (ICLR)</p>
+            <p class="actions">
+              <a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/c673f8b816f065cb6c26bb11dc2116c0-Abstract-Conference.html">paper</a>
+              <a href="https://arxiv.org/abs/2502.09623">arXiv</a>
+              <a href="https://cvlab.unibo.it/gmnerf/">project page</a>
+              <a href="https://github.com/CVLAB-Unibo/gmnerf">code</a>
+            </p>
+            <details><summary>BibTeX</summary>
+<pre>@inproceedings{ballerini2026weight,
+  title     = {Weight Space Representation Learning on Diverse {NeRF} Architectures},
+  author    = {Ballerini, Francesco and Zama Ramirez, Pierluigi and Di Stefano, Luigi and Salti, Samuele},
+  booktitle = {The Fourteenth International Conference on Learning Representations},
+  year      = {2026}
+}</pre></details>
+          </article></li>
+
+        <li><span class="when">2024</span>
+          <article>
+            <h3>Deep Learning on Object-Centric 3D Neural Fields</h3>
+            <p class="authors">Pierluigi Zama Ramirez, Luca De Luigi, Daniele Sirocchi, Adriano Cardace, Riccardo Spezialetti, <b>Francesco Ballerini</b>, Samuele Salti, Luigi Di Stefano</p>
+            <p class="venue">IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</p>
+            <p class="actions">
+              <a href="https://doi.org/10.1109/TPAMI.2024.3430101">paper</a>
+              <a href="https://arxiv.org/abs/2312.13277">arXiv</a>
+              <a href="https://cvlab.unibo.it/nf2vec/">project page</a>
+              <a href="https://github.com/CVLAB-Unibo/nf2vec">code</a>
+            </p>
+            <details><summary>BibTeX</summary>
+<pre>@article{zamaramirez2024deep,
+  title   = {Deep Learning on Object-Centric {3D} Neural Fields},
+  author  = {Zama Ramirez, Pierluigi and De Luigi, Luca and Sirocchi, Daniele and Cardace, Adriano and Spezialetti, Riccardo and Ballerini, Francesco and Salti, Samuele and Di Stefano, Luigi},
+  journal = {IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  volume  = {46},
+  number  = {12},
+  pages   = {9940--9956},
+  year    = {2024},
+  doi     = {10.1109/TPAMI.2024.3430101}
+}</pre></details>
+          </article></li>
+
+        <li><span class="when">2024</span>
+          <article>
+            <h3>Connecting NeRFs, Images, and Text</h3>
+            <p class="authors"><b>Francesco Ballerini</b>, Pierluigi Zama Ramirez, Roberto Mirabella, Samuele Salti, Luigi Di Stefano</p>
+            <p class="venue">IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW)</p>
+            <p class="actions">
+              <a href="https://openaccess.thecvf.com/content/CVPR2024W/INRV/html/Ballerini_Connecting_NeRFs_Images_and_Text_CVPRW_2024_paper.html">paper</a>
+              <a href="https://arxiv.org/abs/2404.07993">arXiv</a>
+              <a href="https://cvlab.unibo.it/clip2nerf/">project page</a>
+              <a href="https://github.com/CVLAB-Unibo/clip2nerf">code</a>
+            </p>
+            <details><summary>BibTeX</summary>
+<pre>@inproceedings{ballerini2024connecting,
+  title     = {Connecting {NeRFs}, Images, and Text},
+  author    = {Ballerini, Francesco and Zama Ramirez, Pierluigi and Mirabella, Roberto and Salti, Samuele and Di Stefano, Luigi},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) Workshops},
+  pages     = {866--876},
+  year      = {2024},
+  doi       = {10.1109/CVPRW63382.2024.00092}
+}</pre></details>
+          </article></li>
+
+        <li><span class="when">2024</span>
+          <article>
+            <h3>Neural Processing of Tri-Plane Hybrid Neural Fields</h3>
+            <p class="authors">Adriano Cardace, Pierluigi Zama Ramirez, <b>Francesco Ballerini</b>, Allan Zhou, Samuele Salti, Luigi Di Stefano</p>
+            <p class="venue">International Conference on Learning Representations (ICLR)</p>
+            <p class="actions">
+              <a href="https://proceedings.iclr.cc/paper_files/paper/2024/hash/d1f9e4a9f109b6e8b75ed362736f22ec-Abstract-Conference.html">paper</a>
+              <a href="https://arxiv.org/abs/2310.01140">arXiv</a>
+              <a href="https://github.com/CVLAB-Unibo/triplane_processing">code</a>
+            </p>
+            <details><summary>BibTeX</summary>
+<pre>@inproceedings{cardace2024neural,
+  title     = {Neural Processing of Tri-Plane Hybrid Neural Fields},
+  author    = {Cardace, Adriano and Zama Ramirez, Pierluigi and Ballerini, Francesco and Zhou, Allan and Salti, Samuele and Di Stefano, Luigi},
+  booktitle = {The Twelfth International Conference on Learning Representations},
+  year      = {2024}
+}</pre></details>
+          </article></li>
+
+        <li><span class="when">2023</span>
+          <article>
+            <h3>MusiComb: a Sample-based Approach to Music Generation Through Constraints</h3>
+            <p class="authors">Luca Giuliani, <b>Francesco Ballerini</b>, Allegra De Filippo, Andrea Borghesi</p>
+            <p class="venue">IEEE International Conference on Tools with Artificial Intelligence (ICTAI)</p>
+            <p class="actions">
+              <a href="https://doi.org/10.1109/ICTAI59109.2023.00036">paper</a>
+              <a href="https://cris.unibo.it/handle/11585/952310">open access PDF</a>
+              <a href="https://frallebini.github.io/musicomb-demo/">demo</a>
+              <a href="https://github.com/frallebini/musicomb">code</a>
+            </p>
+            <details><summary>BibTeX</summary>
+<pre>@inproceedings{giuliani2023musicomb,
+  title     = {{MusiComb}: a Sample-based Approach to Music Generation Through Constraints},
+  author    = {Giuliani, Luca and Ballerini, Francesco and De Filippo, Allegra and Borghesi, Andrea},
+  booktitle = {2023 IEEE 35th International Conference on Tools with Artificial Intelligence (ICTAI)},
+  pages     = {194--198},
+  year      = {2023},
+  doi       = {10.1109/ICTAI59109.2023.00036}
+}</pre></details>
+          </article></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="education">
+      <h2 id="education">Education</h2>
+      <!-- EDUCATION: newest first. Copy one <li> block to add an item. -->
+      <ul class="rows">
+        <li><span class="when">2023</span>
+          <article>
+            <h3>Master’s degree in Artificial Intelligence</h3>
+            <p class="venue">University of Bologna</p>
+            <p class="venue">Thesis: <a href="https://amslaurea.unibo.it/id/eprint/28507/1/thesis.pdf">Alignment of Implicit Neural Representations of 3D Shapes via Permutation Symmetries</a></p>
+            <p class="authors">Supervisor: Samuele Salti</p>
+          </article></li>
+        <li><span class="when">2020</span>
+          <article>
+            <h3>Bachelor’s degree in Computer Engineering</h3>
+            <p class="venue">University of Florence</p>
+            <p class="venue">Thesis: <a href="https://github.com/frallebini/turing-completeness-of-rnns/blob/master/proof.pdf">On the Turing Completeness of Recurrent Neural Networks</a></p>
+            <p class="authors">Supervisor: Andrew D. Bagdanov</p>
+          </article></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="teaching">
+      <h2 id="teaching">Teaching</h2>
+      <!-- TEACHING: one <li> block per course, with a link for each academic year. -->
+      <ul class="rows">
+        <li><span class="when">2023–<wbr>2026</span>
+          <article>
+            <h3>Image Processing and Computer Vision</h3>
+            <p class="venue">Teaching assistant, Master’s degree in Artificial Intelligence, University of Bologna</p>
+            <p class="actions">
+              <a href="https://www.unibo.it/en/study/course-units-transferable-skills-moocs/course-unit-catalogue/course-unit/2025/530660">2025/26</a>
+              <a href="https://www.unibo.it/en/study/course-units-transferable-skills-moocs/course-unit-catalogue/course-unit/2024/446598">2024/25</a>
+              <a href="https://www.unibo.it/en/study/course-units-transferable-skills-moocs/course-unit-catalogue/course-unit/2023/446598">2023/24</a>
+            </p>
+          </article></li>
+        <li><span class="when">2023–<wbr>2025</span>
+          <article>
+            <h3>Machine Learning for Computer Vision</h3>
+            <p class="venue">Teaching assistant, Master’s degree in Artificial Intelligence, University of Bologna</p>
+            <p class="actions">
+              <a href="https://www.unibo.it/en/study/course-units-transferable-skills-moocs/course-unit-catalogue/course-unit/2024/446614">2024/25</a>
+              <a href="https://www.unibo.it/en/study/course-units-transferable-skills-moocs/course-unit-catalogue/course-unit/2023/446614">2023/24</a>
+            </p>
+          </article></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="service">
+      <h2 id="service">Academic service</h2>
+      <!-- ACADEMIC SERVICE: newest first. Copy one <li> block to add an item. -->
+      <ul class="rows">
+        <li><span class="when">2026</span>
+          <p>Reviewer for the <a href="https://artifactsasdata.org/">Neural Network Artifacts as a New Data Modality</a> workshop of the Conference on Neural Information Processing Systems (NeurIPS).</p></li>
+        <li><span class="when">2026</span>
+          <p>Reviewer for the International Conference on Learning Representations (ICLR).</p></li>
+      </ul>
+    </section>
+  </main>
+
+</div>
+
+<!-- FOOTER: the date updates by itself each time the site is published. The text below is only a fallback. -->
+<footer>Last updated: <span id="updated">December 2026</span></footer>
+<script>
+  document.getElementById("updated").textContent =
+    new Date(document.lastModified).toLocaleDateString("en-GB", { month: "long", year: "numeric" });
+</script>
+</body>
+</html>
