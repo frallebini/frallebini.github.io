@@ -239,13 +239,13 @@
     </section>
   </main>
 
-</div>
+  <!-- FOOTER: the date updates by itself each time the site is published. The text below is only a fallback. -->
+  <footer>Last updated: <span id="updated">December 2026</span></footer>
+  <script>
+    document.getElementById("updated").textContent =
+      new Date(document.lastModified).toLocaleDateString("en-GB", { month: "long", year: "numeric" });
+  </script>
 
-<!-- FOOTER: the date updates by itself each time the site is published. The text below is only a fallback. -->
-<footer>Last updated: <span id="updated">December 2026</span></footer>
-<script>
-  document.getElementById("updated").textContent =
-    new Date(document.lastModified).toLocaleDateString("en-GB", { month: "long", year: "numeric" });
-</script>
+</div>
 </body>
 </html>

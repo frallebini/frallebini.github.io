@@ -29,7 +29,6 @@
   color-scheme: light;
   --paper: #f8f0dc;
   --paper-shade: #efe4c8;
-  --tan: #c9b48a;
   --ink: #2a231d;
   --ink-faded: #655746;
   --link: #97291c;
@@ -49,7 +48,7 @@ a:hover { text-decoration-thickness: 2px; }
 a:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 ::selection { background: var(--link); color: var(--paper); }
 
-.page { max-width: 780px; margin: 0 auto; padding: 88px 32px 80px; }
+.page { max-width: 780px; margin: 0 auto; padding: 88px 32px 112px; }
 
 /* Title block, set like the title page of an old book */
 .intro { text-align: center; }
@@ -95,11 +94,11 @@ pre {
   font: 14px/1.5 "Courier Prime", "Courier New", Courier, monospace;
 }
 
-footer { height: 48px; line-height: 48px; text-align: center; background: var(--tan); color: var(--ink); }
+footer { margin-top: 72px; text-align: center; color: var(--ink-faded); }
 
 @media (max-width: 600px) {
   body { font-size: 16px; }
-  .page { padding: 48px 20px 56px; }
+  .page { padding: 48px 20px 72px; }
   h1 { font-size: 26px; letter-spacing: 0.05em; }
   h3 { font-size: 16px; }
   .links a { padding: 8px 0; }
